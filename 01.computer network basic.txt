@@ -1,0 +1,114 @@
+
+=============================
+📘 CCNA Basic Notes – Computer Network (Hinglish)
+=============================
+
+                  +------------------------+
+                  | What is a Computer Network? |
+                  +------------------------+
+
+     Dept-A (Wired Users)                   Dept-B (Wired Users)
+    [PC]--                                 [PC]--
+    [PC]--                                 [PC]--
+    [PC]--   <===> Switch #1 <===>         [PC]--
+    [IP]--                                 [IP]--
+                                           
+                      |     
+                      |                 [Dept A & B connected to Switch]
+                      v     
+                 +---------+
+                 | Switch  | (Core Switch)
+                 +---------+
+                      |
+        -------------------------------
+        |              |             |
+     +------+       +------+      +-------+
+     | SW-1 |       | SW-2 |      |  ISP  |  <---- Internet Service Provider (Cloud)
+     +------+       +------+      +-------+
+        |              |            |
+     [Datacenter-1] [Datacenter-2]  |
+                                   |
+                             +------------+
+                             | Edge Router |
+                             +------------+
+                               /      \
+                              /        \ 
+                        +--------+   +--------+
+                        | WiFi-1 |   | WiFi-2 |
+                        +--------+   +--------+
+                            |            |
+                         [Laptop]     [Laptop]
+                          (User)       (User)
+
+
+LEGEND:
+------
+[PC]   - Wired Desktop
+[IP]   - IP Phone
+SW     - Switch
+WiFi   - Wireless Router / Access Point
+ISP    - Internet Service Provider (Cloud)
+Datacenter - Server Storage
+
+
+🔹 What is a Computer Network?
+Computer Network = 2 ya usse zyada devices (computer, laptop, printer, phone) ko cable ya wireless tarike se connect karna, taaki data ya resources (jaise file, printer, internet) share kiye ja sakein.
+
+---
+
+🔹 Sneakernet - Before Networks
+- Pehle log physically data USB, CD ya floppy se lekar jaate the.
+- Isse "Sneakernet" kehte the – matlab data manually ek device se dusre tak le jaana.
+
+---
+
+🔹 IP Phones
+- Traditional phones alag telephone network use karte the.
+- Aaj kal **IP Phones** use hote hain jo computer network (LAN) par kaam karte hain (VoIP - Voice over IP).
+- Ye bhi IP address use karte hain like a computer.
+
+---
+
+🔹 Network Infrastructure
+- Devices jaise switches, routers, cables milke **network infrastructure** banate hain.
+- Dept-A aur Dept-B ke users ka system **cable ke through** switch se connected hota hai.
+- Infrastructure ka correct design network ki performance aur reliability decide karta hai.
+
+---
+
+🔹 WiFi (Wireless Access)
+- Kai devices **wireless routers** ke through network se judte hain.
+- Wireless LAN (WLAN) = WiFi ke zariye connected devices ka group.
+- Access points (APs) wireless coverage dete hain.
+
+---
+
+🔹 Datacenter
+- Datacenter = Central location jahan servers, storage systems aur other critical applications hote hain.
+- Yahin par company ki files, websites, emails, applications store hote hain.
+- Diagram mein Datacenter-1 aur Datacenter-2 dikh rahe hain – dono core network se connected hote hain.
+
+---
+
+🔹 Internet Connection
+- Company apna internal network ko world se connect karti hai via **ISP (Internet Service Provider)**.
+- Internet connection firewall or edge router ke through secured hota hai.
+- Internet se access milta hai Cloud Services, Websites, Emails, VPNs, etc.
+
+---
+
+=============================
+Quick Recap (One-liners for CCNA)
+=============================
+
+- **Computer Network** - Devices connected to share resources.
+- **Sneakernet** - Old way of carrying data physically.
+- **IP Phone** - Phone using network (VoIP).
+- **Infrastructure** - Switches, cables, routers ka setup.
+- **WiFi Devices** - Devices jo wirelessly connected hain.
+- **Datacenter** - Place where company servers/application run.
+- **Internet** - External world se connect hone ka source (via ISP).
+
+---
+
+

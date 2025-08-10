@@ -1,0 +1,75 @@
+
+==========================
+📘 CCNA Networking Vocabulary – Basics
+==========================
+
+ 1. LAN vs WAN
+-----------------------
+
+🔹 LAN (Local Area Network)
+- Smaller network within a limited area (like office, school, home).
+- High speed, low delay (latency).
+- Devices usually owned by one organization.
+- Example: Connecting all computers in an office.
+
+🔹 WAN (Wide Area Network)
+- Large network that spans over a wide area (cities, countries).
+- Slower speed compared to LAN.
+- Managed by multiple providers (like ISP).
+- Example: Internet, or a company’s branch offices connected across cities.
+
+✔ Easy Tip:  
+> LAN = Local (fast, internal)  
+> WAN = Wide (slow, external)
+
+=====================
+
+ 2. Node vs Host
+-----------------------
+
+🔹 Node:
+- Any device connected to a network (can send or receive data).
+- Includes computers, switches, routers, servers, etc.
+
+🔹 Host:
+- A **type of node** that specifically uses or provides **applications/services**.
+- Has an IP address assigned.
+- Example: Laptop browsing a website, or a web server.
+
+✔ Tip:  
+> All hosts are nodes, but **not all nodes are hosts**.
+
+=====================
+
+ 3. Local vs Remote Resource
+-------------------------------------
+
+🔹 Local Resource:
+- Available on your local network.
+- Stored/accessed from within the same LAN.
+- Fast access with minimal delay.
+- Example: Printer in your same office, shared folder on another PC in LAN.
+
+🔹 Remote Resource:
+- Located on another network (outside your local LAN).
+- Accessed via WAN or Internet.
+- May have higher latency.
+- Example: Google Drive, YouTube, or Remote Server in another city.
+
+✔ Tip:  
+> Local = On LAN  
+> Remote = On WAN / Internet
+
+=====================
+
+ 4. The Internet
+-----------------------
+
+- The internet is a **global WAN** made by interconnecting millions of private, public, academic, business, and government networks.
+- Uses **TCP/IP protocol** to communicate.
+- Provides access to websites, emails, cloud services, etc.
+- Public network available to everyone, through ISPs.
+
+✔ The Internet = "Network of Networks"
+
+==========================

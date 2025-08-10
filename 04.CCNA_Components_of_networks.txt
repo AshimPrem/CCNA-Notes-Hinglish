@@ -1,0 +1,200 @@
+===============================
+🖥️ Servers and Clients – Basic Concept
+===============================
+
+
+📁 File: Client_Server_Diagram.txt
+
+===================================
+🖧 Client-Server Model (Text Diagram)
+===================================
+
+
+               [📱 Client - Smartphone]
+                        ||
+               [💻 Client - Laptop]              [📺 Client - Smart TV]
+                        ||                             ||
+      ~~~~~~ Wireless Connection (WiFi) ~~~~~~         ||
+                        ||                             ||
+                     +--------+                       
+                     | Router |  <--→ (Local WiFi/router)
+                     +--------+    
+                        ||                                   
+               +----------------+                 
+               | Network Switch |  <--| Wired LAN |
+               +----------------+                 
+                        ||
+        -------------------------------------------------
+        ||             ||             ||               ||
+   +-----------+  +-----------+  +-----------+   +-----------------+
+   | Web Server|  | Mail Server|  | File Server|   | App/DB Server  |
+   +-----------+  +-----------+  +-----------+   +-----------------+
+         ||              ||              ||               ||
+        Data          Emails          Files           Applications
+       (HTML)          📧              📁                 📱
+
+===================================
+Client sends request --> Server responds
+===================================
+
+
+
+📌 What is a **Client**?
+
+- Client wo device hota hai jo network par **request send karta hai** kisi service ya file ke liye.
+- Ye device ho sakta hai: Laptop, Smartphone, Tablet, Smart TV, etc.
+
+📱 Example:
+- Jab aap browser me "google.com" dalte ho = Aapka browser (client) Google ke server ko request bhejta hai.
+
+-------------------------------
+
+📌 What is a **Server**?
+
+- Server wo device (ya software) hota hai jo **client se aaye request ka response deta hai**.
+- Wo data, files, websites ya services provide karta hai.
+
+🖥️ Example:
+- Web server website ka HTML page client ke browser ko bhejta hai.
+- Mail server aapke inbox ka data provide karta hai.
+
+--------------------------------
+
+📡 Diagram Explanation (Referring to Image):
+
+1. Clients (laptop, tablet, phone, smart devices) — sab network ke through **data request** kar rahe hain.
+2. Ye request switch/router se pass ho kar **servers** tak jaati hai.
+3. Server unhe data (e.g. websites, files, videos) **provide** karta hai.
+4. Communication is usually client → server → client.
+
+------------------------------
+
+📝 Real-Life Example Use Cases:
+
+- Movie stream karna (Netflix server → your device)
+- Email check karna (Mail server → your device)
+- Website visit karna (Web server → your browser)
+- App update karna (App store server → phone)
+
+------------------------------
+
+🔁 Important Point:
+
+- **Client = Request karta hai**
+- **Server = Response deta hai**
+
+Ye model ko **Client-Server Model** kehte hain.
+
+------------------------------
+
+
+
+
+
+=====================================
+🖥️ Local & Remote Resources – CCNA 
+=====================================
+
+🔹 What are Local Resources?
+---------------------------------------------------
+Wo devices ya components jo **aapke device ke directly connected hote hain**.
+
+📌 Examples:
+- Your own **Hard Disk Drive (HDD)**
+- System **Memory (RAM)**
+- **Keyboard**, Mouse
+- **DVD-ROM Drive**
+- USB Drives connected to your computer
+
+📝 Inka access direct hota hai, bina kisi network ke. 
+
+---
+
+🔹 What are Network (Remote) Resources?
+---------------------------------------------------
+Resources jo aapke device se directly connected nahi hote,
+lekin aap unhe **network (LAN ya Internet)** ke zariye access karte ho.
+
+📌 Examples:
+- **Networked HDDs** (e.g., NAS — Network Attached Storage)
+- **Network Printers** (shared over LAN or WiFi)
+- **Network Servers** → Shared folders or applications
+- **Networked DVD Drives** mounted on other servers/PCs
+
+📝 Ye resources remotely connect hote hain via local ya internet-based network.
+
+---
+
+🔄 Important Note:
+---------------------------------------------------
+❗ Sometimes, **a local-looking device (e.g., nearby printer)** may actually be a **network device**.
+
+> So you can't always tell if something is Local or Networked just by looking at it.
+
+---
+
+🔎 Past vs Present Comparison:
+
+📅 **Earlier Networks:**
+- Mostly used to access **local shared resources** —
+  - Printers, network drives, shared folders.
+  - Internet was limited to research use.
+
+🌐 **Now (Modern Networks):**
+- Mostly depend on **Internet-based remote resources** —
+  - Gmail, Dropbox, Google Docs, OneDrive, Google Calendar, Streaming platforms, etc.
+
+🧠 Example:
+- Email (Local mail server [then] → Gmail [now])
+- File sharing (Shared folder [then] → Google Drive [now])
+
+---
+
+
+==========================================
+🖥️ LOCAL RESOURCES DIAGRAM
+==========================================
+
+          +---------------------------+
+          |       Your Computer       |
+          +---------------------------+
+          |                           |
+          |  [🗃️ HDD (Storage)]         |
+          |  [💾 RAM (Memory)]          |
+          |  [⌨️ Keyboard]              |
+          |  [📀 DVD-ROM Drive]         |
+          |                           |
+          +---------------------------+
+
+📝 These components are **physically connected** to your device.  
+No network is needed to access them.
+
+==========================================
+🌐 NETWORK (REMOTE) RESOURCES DIAGRAM
+==========================================
+
+              Wi-Fi or Ethernet
+                     ||
+                     \/
+          +------------------------+
+          |      Network Switch    |
+          +------------------------+
+                  ||       ||
+           _______/         \______
+          |                        |
+     +----------+           +-------------+
+     |  🖨️ Printer  |           |  🌐 File Server  |
+     |  (Network) |           | (Networked HDD) |
+     +----------+           +-------------+
+                                 ||
+                          +----------------+
+                          |  DVD-ROM on     |
+                          |  Another Server |
+                          +----------------+
+
+📝 These resources are **shared over the network** – need LAN or Internet.
+You access them through your PC using IP address or network path.
+
+Example:
+  - \\SERVER01\SharedFiles
+  - 192.168.1.10/Printer

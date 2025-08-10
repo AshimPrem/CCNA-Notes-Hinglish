@@ -1,0 +1,47 @@
+
+==============================
+📘 Why Do We Need Computer Networks?
+==============================
+
+👉 Networks allow us to **share things easily** between multiple users and devices.
+
+🔹 What Can We Share via Networks?
+--------------------------------------
+1. **Files**  
+   - Documents, images, videos, etc. ko ek system se dusre system par share kar sakte hain.
+
+2. **Programs / Software**  
+   - Ek system par installed program ko dusre users use kar sakte hain over the network.
+
+3. **Resources**  
+   - Shared resources jaise:
+     ✔ Printers  
+     ✔ Scanners  
+     ✔ Networked storage devices (NAS)  
+     ✔ Home devices (like DVRs, Smart TVs, etc.)
+
+---
+
+🔹 Daily Life Example:
+--------------------------------------
+📲 Jab aap phone ya tablet me koi app download karte ho, ya YouTube dekhte ho,
+toh wo **network through hi hota hai** (WiFi ya Mobile Data).
+
+🌐 Network hi allow karta hai aapko:
+- Cloud access
+- Files transfer
+- Software installation
+- Online games/services use karna
+
+---
+
+🔹 Networked Resources Example:
+--------------------------------------
+✔ **Printers** — Office me sab users ek single network printer use karte hain.
+
+✔ **Networked Home Devices** — Jaise DVRs, Smart TVs, Alexa, etc.  
+  Ye sab ek common home network se connected hote hain.
+
+✔ **File Sharing** — Windows Network me doosre PCs ke folders access kar paate hain.
+
+---
