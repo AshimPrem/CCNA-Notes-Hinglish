@@ -198,3 +198,406 @@ You access them through your PC using IP address or network path.
 Example:
   - \\SERVER01\SharedFiles
   - 192.168.1.10/Printer
+
+
+
+==================================================================
+🧱 Common Network Components – NICs (Network Interface Cards)
+==================================================================
+
+🙋‍♂️ What is a NIC?
+
+NIC = Network Interface Card  
+Ye ek hardware component hota hai jo kisi bhi device ko network se connect karta hai.
+
+Har PC, laptop, phone ya tablet me ek NIC hota hai – either wired (Ethernet) ya wireless (Wi-Fi).
+
+==================================================================
+📦 TYPES OF NICs
+==================================================================
+
+
+1️⃣ Ethernet NICs (RJ45)
+
+🖥️ Used mainly in PCs, Laptops, and Servers for Wired LAN access.
+
+Components:
+- RJ45 Port (LAN port on your laptop/PC)
+- Ethernet Cable (Twisted Pair – Cat5e, Cat6)
+- Switch/Router se connect hota hai
+
+🎯 Real-Life Example:
+📌 Jab aap laptop me RJ45 wala LAN cable insert karte ho for faster internet.
+
+🌐 Diagram:
+
+  [Laptop] ←─┬───[LAN Cable]───┐
+            │                 │
+         Ethernet NIC     +--------+       
+                         ▶ Switch ▶────> Internet
+                          +--------+
+
+==================================================================
+
+2️⃣ RJ11 – Telephone NIC (Not used for data LAN)
+
+🔌 RJ11 connector generally used for landlines, DSL modems mein aata hai.
+Ye thinner hota hai RJ45 se. Modern LAN connection ke liye nahi use hota.
+
+==================================================================
+
+3️⃣ Coaxial NICs
+
+📡 Coax cable use hota tha pehle ke broadband connections me.
+Ab mostly used in TVs (DTH), cable modems crossover etc.
+
+Components:
+- Coaxial wall jack (SMA connector)
+- Coax Cable
+- Coax NIC attached modem/router ke back side pe
+
+🎯 Real-Life Example:
+📌 Cable modem connected to internet using coaxial cable (JioFiber, Hathway, etc.)
+
+🧠 Note: Coax connectors:
+- SMA Male/Female versions hote hain
+
+🌐 Diagram:
+
+  [Wall Plate]───(Coax)───[Cable Modem]───(Ethernet)───▶ [WiFi Router]
+
+==================================================================
+
+4️⃣ Wi-Fi NICs (Wireless NICs)
+
+📶 Internal ya USB form me aata hai
+- Inbuilt hota hai mobile phones, tablet, laptops me
+- Without wire connection, ye device ko WiFi router se connect karta hai
+
+🎯 Real-Life Example:
+📌 Jab aapke laptop/phone me WiFi on karke router se connect karte ho.
+
+🌐 Diagram:
+
+  [Laptop 💻] )))) Wi-Fi )))) [WiFi Router]───▶ Internet
+
+  [Mobile 📱] )))) Wi-Fi 
+  [Tablet 🔲] )))) Wi-Fi 
+                       
+
+📝 Bonus Info:
+- Tablet me jo chip aapko dikh rahi hai image me, wo hi Wi-Fi NIC hoti hai
+- PC me yeh PCI slot me lagti hai (external antenna ke saath)
+
+==================================================================
+
+📚 Summary Table
+
+| Type         | Supported Interface | Use Case                      |
+|--------------|---------------------|-------------------------------|
+| Ethernet NIC | RJ45, Cat5e/Cat6    | Fast wired LAN connection     |
+| Coaxial NIC  | Coax cable (SMA)    | Cable modem Internet          |
+| Wi-Fi NIC    | Wireless (hidden)   | Laptops, Phones, Tablets      |
+| RJ11 (Phone) | DSL line            | Telephone, Dial-up (legacy)   |
+
+==================================================================
+
+🔁 Real-Life Device Mapping
+
+| Device       | NIC Type Used          |
+|--------------|------------------------|
+| Desktop PC   | Ethernet NIC (RJ45)    |
+| Laptop       | Wi-Fi + Ethernet NIC   |
+| Phone        | Wi-Fi NIC (inbuilt)    |
+| Cable Modem  | Coaxial + RJ45 NIC     |
+| Printer      | Ethernet / Wi-Fi NIC   |
+
+==================================================================
+
+
+
+
+===================================================
+🔌 SWITCHES – Common Network Component (CCNA)
+===================================================
+
+📘 What is a Switch?
+
+➡️ Switch ek **network device** hai jo multiple devices ko **same network (LAN)** me connect karta hai.
+
+➡️ It operates at **Layer 2 (Data Link Layer)** of the OSI model, and it uses **MAC addresses** to forward frames.
+
+===================================================
+🛠️ Function of a Switch:
+
+1. **Multiple devices ko connect karta hai** (PCs, printers, access points)
+2. **MAC address** ke basis par data forward karta hai
+3. Broadcast nahi karta unnecessarily (unlike hub)
+4. Intelligent device hai - learning, filtering, forwarding karta hai
+
+===================================================
+🔄 Hub vs Switch (Basic Difference)
+
+| Feature         | Hub                    | Switch                     |
+|-----------------|------------------------|----------------------------|
+| Layer in OSI    | Layer 1 (Physical)     | Layer 2 (Data Link)        |
+| Data Forwarding | To all ports (Broadcast)| Only to specific port (Unicast) |
+| Speed           | Slow                   | Faster                     |
+| Intelligence    | No                     | Yes (uses MAC address)     |
+
+===================================================
+💻 Real-Life Example (Office Network):
+
+Imagine ek office jahan 6 log computers use kar rahe hain aur ek printer bhi network pe hai.
+
+🌐 Diagram:
+
+                +------------------+
+                |     Switch       |
+                +--------+---------+
+                         |
+        -----------------------------------------
+        |      |       |       |       |       |
+     [PC1]  [PC2]   [Laptop] [Printer] [AP]  [PC3]
+
+Sab devices switch se connect hote hain. Jab PC1 ne printer ko print bhejna hai, 
+switch sirf printer wale port pe data bhejega — not to all.
+
+===================================================
+⚙️ Types of Switches:
+
+1. **Unmanaged Switch:**
+   - Plug-and-play type
+   - Small home/office use
+   - Configuration nahi hoti
+
+2. **Managed Switch:**
+   - VLAN, STP, SNMP jaise features support karta hai
+   - CLI/web interface se configure kiya ja sakta hai
+   - Mostly used in organizations/enterprises
+
+===================================================
+📍 Features of Managed Switch (CCNA Relevant):
+
+- VLAN support
+- Port security
+- MAC address table
+- Remote access via SSH/Telnet
+- Bandwidth control
+- Port mirroring (monitoring traffic)
+
+===================================================
+📦 Switch vs Router vs Hub – Quick Summary
+
+| Device   | Works On Layer | Uses Address | Job                         |
+|----------|----------------|--------------|-----------------------------|
+| Hub      | Layer 1        | None         | Send data to all ports      |
+| Switch   | Layer 2        | MAC address  | Send data only to right port|
+| Router   | Layer 3        | IP address   | Connects different networks |
+
+===================================================
+🧠 Extra Tip (Exam Use):
+
+💡 MAC address table is also called "CAM Table" = Content Addressable Memory  
+Router = Gateway between networks  
+Switch = Central device within a LAN
+
+
+
+
+===========================================================
+🚦 ROUTERS – Common Network Component (CCNA)
+===========================================================
+
+📘 What is a Router?
+
+Router ek device hai jo **different networks ko connect karta hai**  
+aur data packets ko **best path ke through forward** karta hai using **IP address**
+
+Works at 📍 **Layer 3 (Network Layer)** in OSI model.
+
+📌 Example:  
+Jab aap ghar se WiFi use karke Internet chala rahe hote ho,
+toh aapka router local network (LAN) ko Internet (WAN) se connect karta hai.
+
+===========================================================
+🧱 What Routers Do:
+
+1️⃣ Connect **different networks** (LAN to WAN, Office A to Office B, etc.)  
+2️⃣ Forward data using **IP address (not MAC)**  
+3️⃣ Run **routing protocols** like RIP, OSPF, EIGRP, BGP  
+4️⃣ Provide **NAT**, **DHCP**, **Firewall** features (in modern routers)  
+5️⃣ Separate **broadcast domains**
+
+===========================================================
+🎯 Real-Life Examples
+
+✅ Ghar ka WiFi router:
+- Internally ek **home subnet** banata hai (192.168.x.x)
+- Bahar ke internet se connect hota hai via public IP
+
+✅ Office Routers:
+- Multiple branch offices connect karna
+- Inter-VLAN routing
+- Load balancing, failover
+
+===========================================================
+🌐 Diagram – Basic Router Usage
+
+          [Laptop1]       [PC2]
+              │             │
+              └────Switch───┘
+                     │
+               +------------+
+               |   Router   |
+               +------------+
+                    │
+              ┌────────────┐
+              ↓   Internet ↓
+              └────────────┘
+
+✔❗ Switch → LAN manage karta hai  
+✔❗ Router → LAN aur Internet ke beech ka path decide karta hai
+
+===========================================================
+🖥️ Router vs Switch – Key Differences
+
+| Feature         | Switch                         | Router                        |
+|-----------------|--------------------------------|-------------------------------|
+| OSI Layer       | Layer 2 (Data Link)            | Layer 3 (Network)             |
+| Addressing      | MAC Address                    | IP Address                    |
+| Purpose         | Devices ko interconnect karo   | Networks ko interconnect karo |
+| Broadcast       | Forward within LAN             | Blocks broadcast between LANs |
+| Protocols       | No routing                     | Uses IP routing protocols     |
+| Speed           | Fast switching                 | Routing decisions take time   |
+
+===========================================================
+⚙️ Cisco Router Example – 2801 ISR
+
+📝 Cisco 2801 ISR (Integrated Services Router)  
+- Hardware looks like switch, but internally different  
+- Software features zyada hote hain:
+  - Routing
+  - NAT
+  - Access Control Lists (ACLs)
+  - VPN
+  - DHCP Server
+  - Firewall Services
+
+===========================================================
+🛠️ Hardware vs Software Features
+
+| Device     | Hardware-Based | Software-Based               |
+|------------|----------------|------------------------------|
+| Switch     | Yes            | Limited (Unless Layer 3)     |
+| Router     | Yes            | Advanced features supported  |
+
+🔑 Note:
+➡ Router zyada **SW (software)-based logic** use karta hai.  
+➡ Isliye configuration aur troubleshooting CLI se hoti hai (via console, SSH, Telnet)
+
+===========================================================
+
+
+=========================================================================
+🛡️ FIREWALLS & IPS – Common Network Security Components (CCNA)
+=========================================================================
+
+📘 What is a Firewall?
+
+➡️ Firewall ek **security device** hai jo aapke network me aane/jane wale traffic ko 
+**allow ya block** karta hai — based on security rules.
+
+➡️ It acts as a **barrier (diwaar)** between **trusted network (LAN)** and **untrusted network (Internet)**
+
+=========================================================================
+🔰 Types of Firewalls:
+
+🔹 1. Traditional Firewall
+----------------------------
+✔ Works on **Layer 3 & 4** (Network + Transport Layer)  
+✔ Checks:
+   - IP Address (IPv4/IPv6)
+   - TCP/UDP Port Number
+✔ Decision based on: **Access Control Lists (ACL rules)**
+
+📝 Example:  
+Allow port 80 (HTTP), block port 23 (Telnet)
+
+🔁 Simple Logic:
+IF Source IP = 10.0.0.5 AND Port = 80
+THEN ALLOW
+ELSE DENY
+
+
+---
+
+🔹 2. Next-Generation Firewall (NGFW)
+--------------------------------------
+✔ Works at **Layer 7** (Application Layer)  
+✔ Does **deep-packet inspection** (inside the data payload)  
+✔ Can detect:
+   - Types of apps (Facebook, Netflix)
+   - Malware
+   - VPN tunneling
+
+✅ Smart features:
+- Application awareness  
+- URL filtering  
+- Threat detection  
+- Integration with external security services
+
+🧠 Real-Life: Cisco ASA with FirePOWER is an NGFW
+
+---
+
+🔹 3. IPS – Intrusion Prevention System
+-----------------------------------------
+✔ Full form: **Intrusion Prevention System**  
+✔ IPS detects **malicious or strange traffic** and blocks it in real-time
+
+🛜 It can:
+- Stop DDoS attacks  
+- Block known threats using database  
+- Automatically respond to attack patterns
+
+🔁 IPS works closely with Firewalls.
+
+=========================================================================
+🖥️ Real-Life Example Scenario (Office)
+
+                     🌐 Internet
+                          |
+       +------------------🔻------------------+
+       |             🔥 Firewall/NGFW        |
+       +------------------🔺------------------+
+                          |
+        [Internal Switch] → [PCs, Phones, Printers, Server]
+                          |
+                      IPS/IDS System
+
+Firewall decides what to allow. IPS monitors what’s allowed.
+If IPS detects something fishy — it blocks/drop/alerts the admin.
+
+=========================================================================
+
+📦 SUMMARY TABLE – Firewall vs IPS
+
+| Feature       | Firewall                   | IPS (Intrusion Prevention)        |
+|---------------|----------------------------|-----------------------------------|
+| Purpose       | Allow/Block based on rules | Detect threats and take action    |
+| Layer         | L3-4 (Traditional) / L7 (NGFW)| Mostly Layer 7                   |
+| Inspects      | IP, Port / App Traffic     | Payload scanning, signature-based|
+| Reaction      | Allow or block             | Block, drop, or alert             |
+| Proactive     | No                         | Yes                               |
+
+=========================================================================
+
+💡 Example Policies in Real World:
+
+- Block Torrent downloads on office WiFi
+- Allow Gmail but block suspicious attachments
+- Prevent brute-force login attempts to servers
+
+=========================================================================
+
